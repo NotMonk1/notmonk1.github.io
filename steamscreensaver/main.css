@@ -22,7 +22,7 @@ html, body {
     right: 16px;
     font-family: Arial, sans-serif;
     font-size: 11px;
-    color: white;
+    color: #ffffff;
     opacity: 0.35;
     pointer-events: none;
     z-index: 99999;
