@@ -18,13 +18,15 @@ html, body {
 
 .disclaimer {
     position: fixed;
-    bottom: 12px;
-    right: 16px;
-    font-family: Arial, sans-serif;
-    font-size: 11px;
+    bottom: 18px;
+    right: 20px;
     color: #ffffff;
-    opacity: 0.35;
+    opacity: 0.65;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
     pointer-events: none;
-    z-index: 99999;
     user-select: none;
+    z-index: 2147483647;
 }
