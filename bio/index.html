@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09070e">
+    <title>NotMonk (@notmonk.idi0t)</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="songs.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="scene"></div>
+    <div class="shade"></div>
+
+    <main class="stage">
+        <article class="profile">
+            <img class="avatar" src="Assets/pfp.png" alt="NotMonk's profile picture" onerror="this.hidden = true">
+
+            <h1>NOTMONK <span>(@NOTMONK.IDI0T)</span></h1>
+            <p class="handle">@notmonk</p>
+
+            <p class="bio">
+                Gorilla Tag modder. Programmer
+                <br>
+                (Python, C#, and Unity developing)
+            </p>
+
+            <nav class="socials" aria-label="Social media links">
+                <a href="https://youtube.com/@NotMonk1" aria-label="YouTube" target="_blank" rel="noopener noreferrer">📹</a>
+                <a href="https://open.spotify.com/user/31ov6zp353hzlb5xs5t7jxkcp5xa?si=0d3e210e06fa4746" aria-label="Spotify" target="_blank" rel="noopener noreferrer">🎵</a>
+                <a href="https://github.com/NotMonk1" aria-label="GitHub" target="_blank" rel="noopener noreferrer">💻</a>
+            </nav>
+
+            <section class="music" aria-label="Music player">
+                <div class="album">♫</div>
+
+                <div class="track">
+                    <h2 id="track-title">Loading music...</h2>
+                    <p id="track-artist">NotMonk's playlist</p>
+                </div>
+
+                <button id="mute-button" type="button" aria-label="Mute or unmute">◖))</button>
+
+                <audio id="audio" preload="metadata"></audio>
+
+                <input id="progress" type="range" min="0" max="1000" value="0" aria-label="Seek through song">
+            </section>
+            <div class="controls">
+                <button id="previous-button" type="button" aria-label="Previous song">|◀</button>
+                <button id="play-button" type="button" aria-label="Play or pause">▶</button>
+                <button id="next-button" type="button" aria-label="Next song">▶|</button>
+                <button id="shuffle-button" type="button" aria-label="Toggle shuffle">⤨</button>
+            </div>
+
+            <details class="playlist-wrap">
+                <summary>
+                    <span>PLAYLIST</span>
+                    <span id="song-count">0 TRACKS</span>
+                </summary>
+                <ol id="playlist"></ol>
+            </details>
+
+            <a class="server" href="https://nmv.skyehub.org" target="_blank" rel="noopener noreferrer">
+                JOIN MY SERVER
+            </a>
+        </article>
+
+        <div class="watermark">MADE BY NOTMONK</div>
+    </main>
+</body>
+</html>
