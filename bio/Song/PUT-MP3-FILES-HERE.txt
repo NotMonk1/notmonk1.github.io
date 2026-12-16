@@ -1,0 +1,1 @@
+Put all your .mp3 files in this folder, then run python3 generate-songs.py from bio/.\n
